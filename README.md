@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @judochampion
-- 👀 I’m interested in football and webmaster of a website of my football team. 
-- 🌱 I’m currently learning mainly about WPF, Xamarin, 3D Modeling and Dependency Injection.
-- 💞️ I’m looking to collaborate on WPF, 3D Modeling, algorithms especially about discrete maths and graph theory.
-- 📫 Reach me via e-mail at joachimally@gmail.com .
+- 👀 I’m interested in football, IT and furniture work. 
+- 🌱 I’m currently learning mainly about AI development, still leaning a bit on my .NET background.
+- 💞️ I’m looking to collaborate on some open-source projects that I have made public here.
+- 📫 Reach me via e-mail at joachimally@gmail.com.
 - 💻 Stack Overflow Account: https://stackoverflow.com/users/2576644/joachimally .
 
 <!---
